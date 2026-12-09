@@ -81,7 +81,7 @@ const Projects = () => {
                     <h3 className="project-title">{project.title}</h3>
                     <p className="project-subtitle">{project.subtitle}</p>
                   </div>
-                  <FiArrowUpRight className="project-arrow" />
+                  {/* <FiArrowUpRight className="project-arrow" /> */}
                 </div>
 
                 <p className="project-description">{project.description}</p>

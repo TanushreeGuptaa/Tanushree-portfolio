@@ -31,12 +31,12 @@ const Contact = () => {
       value: 'tanushreegupta2201@gmail.com',
       href: 'mailto:tanushreegupta2201@gmail.com',
     },
-    {
-      icon: <FiPhone />,
-      label: 'Phone',
-      value: '+91-7850068849',
-      href: 'tel:+917850068849',
-    },
+    // {
+    //   icon: <FiPhone />,
+    //   label: 'Phone',
+    //   value: '+91-75432850068990999849',
+    //   href: 'tel:+9177658500548897568849',
+    // },
     {
       icon: <FiMapPin />,
       label: 'Location',
@@ -81,7 +81,7 @@ const Contact = () => {
                 <span className="contact-socials-label">Find me on</span>
                 <div className="contact-social-links">
                   <a
-                    href="https://linkedin.com/in/tanushree-gupta"
+                    href="https://www.linkedin.com/in/tanushree-gupta-27010a22a/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="social-icon"
@@ -90,7 +90,7 @@ const Contact = () => {
                     <FaLinkedinIn />
                   </a>
                   <a
-                    href="https://github.com/"
+                    href="https://github.com/TanushreeGuptaa"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="social-icon"
